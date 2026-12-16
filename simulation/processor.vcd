@@ -1,0 +1,465 @@
+$date
+	Wed Dec 16 11:00:54 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module processor_tb $end
+$var wire 4 ! result [3:0] $end
+$var wire 1 " done $end
+$var reg 1 # clk $end
+$var reg 1 $ reset $end
+$scope module uut $end
+$var wire 1 # clk $end
+$var wire 4 % memory_write_data [3:0] $end
+$var wire 1 $ reset $end
+$var wire 1 & reg_write $end
+$var wire 4 ' read_data2 [3:0] $end
+$var wire 4 ( read_data1 [3:0] $end
+$var wire 1 ) mem_write $end
+$var wire 4 * mem_read_data [3:0] $end
+$var wire 1 + mem_read $end
+$var wire 4 , alu_result [3:0] $end
+$var wire 2 - alu_opcode [1:0] $end
+$var reg 1 " done $end
+$var reg 16 . instruction [15:0] $end
+$var reg 1 / memory_read_enable $end
+$var reg 1 0 memory_write_enable $end
+$var reg 3 1 pc [2:0] $end
+$var reg 4 2 result [3:0] $end
+$var reg 2 3 rf_write_addr [1:0] $end
+$var reg 4 4 rf_write_data [3:0] $end
+$var reg 1 5 rf_write_enable $end
+$var reg 3 6 state [2:0] $end
+$scope module alu_unit $end
+$var wire 2 7 opcode [1:0] $end
+$var wire 4 8 B [3:0] $end
+$var wire 4 9 A [3:0] $end
+$var reg 1 : carry $end
+$var reg 4 ; result [3:0] $end
+$upscope $end
+$scope module cu $end
+$var wire 4 < instruction [3:0] $end
+$var reg 2 = alu_opcode [1:0] $end
+$var reg 1 + mem_read $end
+$var reg 1 ) mem_write $end
+$var reg 1 & reg_write $end
+$upscope $end
+$scope module data_memory $end
+$var wire 4 > address [3:0] $end
+$var wire 1 # clk $end
+$var wire 1 / mem_read $end
+$var wire 1 0 mem_write $end
+$var wire 1 $ reset $end
+$var wire 4 ? write_data [3:0] $end
+$var reg 4 @ read_data [3:0] $end
+$var integer 32 A i [31:0] $end
+$upscope $end
+$scope module rf $end
+$var wire 1 # clk $end
+$var wire 2 B read_addr1 [1:0] $end
+$var wire 2 C read_addr2 [1:0] $end
+$var wire 4 D read_data1 [3:0] $end
+$var wire 4 E read_data2 [3:0] $end
+$var wire 1 $ reset $end
+$var wire 2 F write_addr [1:0] $end
+$var wire 4 G write_data [3:0] $end
+$var wire 1 5 write_enable $end
+$var integer 32 H i [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b100 H
+b101 G
+b0 F
+b0 E
+b0 D
+b0 C
+b0 B
+b10000 A
+b0 @
+b0 ?
+b0 >
+b0 =
+b0 <
+b0 ;
+0:
+b0 9
+b0 8
+b0 7
+b0 6
+15
+b101 4
+b0 3
+b0 2
+b0 1
+00
+0/
+b0 .
+b0 -
+b0 ,
+0+
+b0 *
+0)
+b0 (
+b0 '
+0&
+b0 %
+1$
+0#
+0"
+b0 !
+$end
+#5
+b10000 A
+b100 H
+1#
+#10
+0#
+0$
+#15
+b1010 ,
+b1010 ;
+b1 3
+b1 F
+b11 4
+b11 G
+15
+b101 %
+b101 ?
+b101 (
+b101 9
+b101 D
+b101 '
+b101 8
+b101 E
+b1 6
+1#
+#20
+0#
+#25
+b1010 4
+b1010 G
+b0 3
+b0 F
+05
+b10 6
+1#
+#30
+0#
+#35
+b1000 4
+b1000 G
+b1000 ,
+b1000 ;
+1&
+b10 3
+b10 F
+b11 '
+b11 8
+b11 E
+b1 C
+b1 <
+b11 6
+b1100001000000 .
+1#
+#40
+0#
+#45
+15
+b100 6
+1#
+#50
+0#
+#55
+05
+b10 6
+b1 1
+b1000 !
+b1000 2
+1#
+#60
+0#
+#65
+b101 4
+b101 G
+b101 ,
+b101 ;
+b1 -
+b1 7
+b1 =
+1&
+b11 3
+b11 F
+b1000 %
+b1000 ?
+b1000 (
+b1000 9
+b1000 D
+b10 B
+b10 <
+b11 6
+b10111001000000 .
+1#
+#70
+0#
+#75
+15
+b100 6
+1#
+#80
+0#
+#85
+05
+b10 6
+b10 1
+b101 !
+b101 2
+1#
+#90
+0#
+#95
+b0 4
+b0 G
+b0 ,
+b0 ;
+b10 -
+b10 7
+b10 =
+1&
+b0 3
+b0 F
+b101 '
+b101 8
+b101 E
+b11 C
+b11 <
+b11 6
+b11001011000000 .
+1#
+#100
+0#
+#105
+15
+b100 6
+1#
+#110
+0#
+#115
+05
+b10 6
+b11 1
+b0 !
+b0 2
+1#
+#120
+0#
+#125
+b101 4
+b101 G
+b101 ,
+b101 ;
+b11 -
+b11 7
+b11 =
+1&
+b1 3
+b1 F
+b0 %
+b0 ?
+b0 (
+b0 9
+b0 D
+b0 B
+b100 <
+b11 6
+b100010011000000 .
+1#
+#130
+0#
+#135
+15
+b100 6
+1#
+#140
+0#
+#145
+05
+b10 6
+b100 1
+b101 !
+b101 2
+1#
+#150
+0#
+#155
+1)
+b0 -
+b0 7
+b0 =
+0&
+b0 3
+b0 F
+b101 %
+b101 ?
+b101 (
+b101 9
+b101 D
+b1 B
+b0 '
+b0 8
+b0 E
+b0 C
+b110 <
+b10 >
+b11 6
+b110000100001000 .
+1#
+#160
+0#
+#165
+10
+b100 6
+1#
+#170
+0#
+#175
+00
+b10 6
+b101 1
+1#
+#180
+0#
+#185
+b0 4
+b0 G
+b0 ,
+b0 ;
+1&
+1+
+0)
+b10 3
+b10 F
+b0 %
+b0 ?
+b0 (
+b0 9
+b0 D
+b0 B
+b101 <
+b11 6
+b101100000001000 .
+1#
+#190
+0#
+#195
+1/
+b100 6
+1#
+#200
+0#
+#205
+b101 4
+b101 G
+15
+0/
+b101 6
+b101 *
+b101 @
+1#
+#210
+0#
+#215
+b0 4
+b0 G
+05
+b110 6
+1"
+1#
+#220
+0#
+#225
+1#
+#230
+0#
+#235
+1#
+#240
+0#
+#245
+1#
+#250
+0#
+#255
+1#
+#260
+0#
+#265
+1#
+#270
+0#
+#275
+1#
+#280
+0#
+#285
+1#
+#290
+0#
+#295
+1#
+#300
+0#
+#305
+1#
+#310
+0#
+#315
+1#
+#320
+0#
+#325
+1#
+#330
+0#
+#335
+1#
+#340
+0#
+#345
+1#
+#350
+0#
+#355
+1#
+#360
+0#
+#365
+1#
+#370
+0#
+#375
+1#
+#380
+0#
+#385
+1#
+#390
+0#
+#395
+1#
+#400
+0#
+#405
+1#
+#410
+0#

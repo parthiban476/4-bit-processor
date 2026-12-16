@@ -1,0 +1,69 @@
+$date
+	Wed Dec 16 08:02:50 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module control_unit_tb $end
+$var wire 1 ! reg_write $end
+$var wire 1 " mem_write $end
+$var wire 1 # mem_read $end
+$var wire 2 $ alu_opcode [1:0] $end
+$var reg 4 % instruction [3:0] $end
+$scope module uut $end
+$var wire 4 & instruction [3:0] $end
+$var reg 2 ' alu_opcode [1:0] $end
+$var reg 1 # mem_read $end
+$var reg 1 " mem_write $end
+$var reg 1 ! reg_write $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 '
+b1 &
+b1 %
+b0 $
+0#
+0"
+1!
+$end
+#10
+b1 $
+b1 '
+1!
+b10 %
+b10 &
+#20
+b10 $
+b10 '
+1!
+b11 %
+b11 &
+#30
+b11 $
+b11 '
+1!
+b100 %
+b100 &
+#40
+1#
+b0 $
+b0 '
+1!
+b101 %
+b101 &
+#50
+1"
+0#
+0!
+b110 %
+b110 &
+#60
